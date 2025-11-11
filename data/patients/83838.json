@@ -1,0 +1,13 @@
+{
+  "patientId": "83838",
+  "name": "Mohamed",
+  "annotations": {
+    "6": {
+      "notes": "problem 2",
+      "anatomicalName": "Fused Root",
+      "lastUpdated": "2025-11-11T19:42:21.824Z"
+    }
+  },
+  "createdAt": "2025-11-11T19:42:07.095Z",
+  "lastModified": "2025-11-11T19:42:21.824Z"
+}

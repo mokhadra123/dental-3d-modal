@@ -1,0 +1,33 @@
+{
+  "patientId": "P001",
+  "name": "John Smith",
+  "annotations": {
+    "1": {
+      "notes": "Moderate occlusal wear noted. Patient reports occasional sensitivity when chewing. No visible caries detected.",
+      "anatomicalName": "Occlusal Surface",
+      "lastUpdated": "2025-01-15T10:30:00.000Z"
+    },
+    "6": {
+      "notes": "Small crack visible on mesio-buccal cusp. Monitor for progression. Patient advised to avoid hard foods on this side.",
+      "anatomicalName": "Mesio-Buccal Cusp",
+      "lastUpdated": "2025-01-15T10:35:00.000Z"
+    },
+    "7": {
+      "notes": "jm",
+      "anatomicalName": "Disto-Buccal Cusp",
+      "lastUpdated": "2025-10-28T21:37:15.874Z"
+    },
+    "10": {
+      "notes": "problem 1",
+      "anatomicalName": "Cervical Line (CEJ)",
+      "lastUpdated": "2025-11-11T19:41:40.015Z"
+    },
+    "11": {
+      "notes": "سسسسس",
+      "anatomicalName": "Occlusal Table",
+      "lastUpdated": "2025-10-28T21:49:58.527Z"
+    }
+  },
+  "createdAt": "2025-01-10T09:00:00.000Z",
+  "lastModified": "2025-11-11T19:41:40.015Z"
+}

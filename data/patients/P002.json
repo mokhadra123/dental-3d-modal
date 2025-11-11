@@ -1,0 +1,13 @@
+{
+  "patientId": "P002",
+  "name": "Sarah Johnson",
+  "annotations": {
+    "1": {
+      "notes": "شششش",
+      "anatomicalName": "Mesiobuccal Cusp",
+      "lastUpdated": "2025-10-28T21:50:14.776Z"
+    }
+  },
+  "createdAt": "2025-01-12T14:20:00.000Z",
+  "lastModified": "2025-10-28T21:50:14.776Z"
+}

@@ -1,0 +1,134 @@
+{
+  "tooth_type": "maxillary_third_molar",
+  "description": "Maxillary third molar with 12 essential anatomical annotation points",
+  "hotspots": [
+    {
+      "id": 1,
+      "name": "Mesiobuccal Cusp",
+      "type": "cusp",
+      "category": "major_cusp",
+      "position": { "x": -14.5, "y": 54, "z": -20 },
+      "normal": { "x": 0.5, "y": 0.7, "z": 0.5 },
+      "description": "Larger of the two buccal cusps, forms the mesial-buccal corner of the occlusal surface.",
+      "clinical_significance": "Primary functional cusp for mastication"
+    },
+    {
+      "id": 2,
+      "name": "Distobuccal Cusp",
+      "type": "cusp",
+      "category": "major_cusp",
+      "position": { "x": -26, "y": 53, "z": -20 },
+      "normal": { "x": -0.5, "y": 0.7, "z": 0.5 },
+      "description": "Smaller buccal cusp, forms the distal-buccal corner.",
+      "clinical_significance": "Secondary functional cusp for crushing food"
+    },
+    {
+      "id": 3,
+      "name": "Lingual Cusp",
+      "type": "cusp",
+      "category": "major_cusp",
+      "position": { "x": -20, "y": 53, "z": -30 },
+      "normal": { "x": 0.0, "y": 0.7, "z": -0.7 },
+      "description": "Single large cusp on the lingual (tongue-side) aspect.",
+      "clinical_significance": "Main lingual support for occlusion"
+    },
+    {
+      "id": 4,
+      "name": "Buccal Developmental Groove",
+      "type": "groove",
+      "category": "developmental_groove",
+      "position": { "x": -20, "y": 51, "z": -18 },
+      "normal": { "x": 0.0, "y": 1.0, "z": 0.0 },
+      "description": "Developmental groove separating the mesiobuccal and distobuccal cusps.",
+      "clinical_significance": "Common site for caries initiation, requires careful examination"
+    },
+    {
+      "id": 5,
+      "name": "Central Fossa",
+      "type": "fossa",
+      "category": "depression",
+      "position": { "x": -20, "y": 50, "z": -25 },
+      "normal": { "x": 0.0, "y": 1.0, "z": 0.0 },
+      "description": "Deep central depression in the occlusal surface with multiple supplementary grooves.",
+      "clinical_significance": "High-risk area for pit and fissure caries"
+    },
+    {
+      "id": 6,
+      "name": "Fused Root",
+      "type": "root",
+      "category": "root_anatomy",
+      "position": { "x": -20, "y": 28, "z": -25 },
+      "normal": { "x": 0.0, "y": -1.0, "z": 0.0 },
+      "description": "Single tapered root formed by fusion of originally three roots.",
+      "clinical_significance": "Important for extraction planning and endodontic treatment"
+    },
+    {
+      "id": 7,
+      "name": "Mesiolingual Cusp",
+      "type": "cusp",
+      "category": "major_cusp",
+      "position": { "x": -15, "y": 52, "z": -28 },
+      "normal": { "x": 0.5, "y": 0.7, "z": -0.5 },
+      "description": "Mesial lingual cusp in 4-cusp variant. Usually larger than distolingual cusp.",
+      "clinical_significance": "Provides mesial lingual occlusal support"
+    },
+    {
+      "id": 8,
+      "name": "Distolingual Cusp",
+      "type": "cusp",
+      "category": "major_cusp",
+      "position": { "x": -25, "y": 51, "z": -28 },
+      "normal": { "x": -0.5, "y": 0.7, "z": -0.5 },
+      "description": "Distal lingual cusp in 4-cusp variant. Typically smaller than mesiolingual cusp.",
+      "clinical_significance": "Provides distal lingual occlusal support"
+    },
+    {
+      "id": 9,
+      "name": "Central Developmental Groove",
+      "type": "groove",
+      "category": "developmental_groove",
+      "position": { "x": -20, "y": 51, "z": -25 },
+      "normal": { "x": 0.0, "y": 1.0, "z": 0.0 },
+      "description": "Main developmental groove running mesiodistally, separating buccal and lingual cusps.",
+      "clinical_significance": "Primary developmental landmark, caries-prone area"
+    },
+    {
+      "id": 10,
+      "name": "Cervical Line (CEJ)",
+      "type": "anatomical_landmark",
+      "category": "boundary",
+      "position": { "x": -20, "y": 40, "z": -25 },
+      "normal": { "x": 0.0, "y": -1.0, "z": 0.0 },
+      "description": "The cervical line marking the junction between enamel (crown) and cementum (root).",
+      "clinical_significance": "Important landmark for periodontal assessment and crown preparation"
+    },
+    {
+      "id": 11,
+      "name": "Occlusal Table",
+      "type": "surface",
+      "category": "functional_area",
+      "position": { "x": -20, "y": 52, "z": -25 },
+      "normal": { "x": 0.0, "y": 1.0, "z": 0.0 },
+      "description": "The functional chewing surface bounded by cusps and marginal ridges.",
+      "clinical_significance": "Primary surface for mastication and occlusal contacts"
+    },
+    {
+      "id": 12,
+      "name": "Root Apex",
+      "type": "anatomical_landmark",
+      "category": "root_anatomy",
+      "position": { "x": -20, "y": 24, "z": -25 },
+      "normal": { "x": 0.0, "y": -1.0, "z": 0.0 },
+      "description": "Terminal end of the fused root. May be curved or irregular in third molars.",
+      "clinical_significance": "Critical landmark for endodontic treatment and extraction"
+    }
+  ],
+  "metadata": {
+    "version": "2.0",
+    "total_hotspots": 12,
+    "coordinate_system": "Model space coordinates (origin at center)",
+    "notes": "Essential anatomical template for maxillary third molar - 12 mandatory points",
+    "removed_points": ["original IDs: 6, 11, 12, 13, 16, 17"],
+    "removed_categories": ["supplementary_groove", "mesial/distal fossae", "marginal ridges"]
+  }
+}
